@@ -20,25 +20,43 @@ Every function has a property called `$crtmm$` which contains its runtime metamo
 
 The metamodel object keys can vary depending on what they're describing, but all have these keys in common:
 
+Key     | Description
+--------|------------
 | mod   | A reference to the compile-time model. |
+--------|------------
 | d     | The path to the model inside the compile-time model, as a list of keys. |
+--------|------------
 | tp    | (optional) for generic stuff, this key contains the type parameter information. |
+--------|------------
 | an    | The annotations that have arguments or cannot be packed into a bitmap for whatever reason. |
+--------|------------
 | pa    | The packed annotations. |
+--------|------------
 | $cont | (optional) A reference to the containing type or function. |
+--------|------------
 
 ### Type metamodels
 
 Type metamodel objects have these keys in addition to the common ones:
 
+Key     | Description
+--------|------------
 | sts   | The list of satisfied types. |
+--------|------------
 | of    | The list of algebraic types (references to their definitions), or the name of the self-type. |
+--------|------------
 | super | The type's supertype. |
+--------|------------
 | ps    | For constructors or classes with initializers, the parameter list. |
+--------|------------
 
 ### Function metamodels
 
 Function metamodel objects have these keys:
 
+Key  | Description
+-----|----------
 | $t | The return type. For functions with MPL this is the return type of the innermost function. |
+-----|----------
 | ps | The parameter list. For functions with MPL this is the parameter list of the outermost function. |
+-----|----------
