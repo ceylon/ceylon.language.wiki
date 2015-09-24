@@ -52,6 +52,23 @@ Key     | Description
 | pa    | The packed annotations. |
 | $cont | (optional) A reference to the containing type or function. |
 
+#### Packed annotations
+
+Mask    | Description
+--------|------------
+1|`shared`
+2|`actual`
+4|`formal`
+8|`default`
+16|`sealed`
+32|`final`
+64|`native`
+128|`late`
+256|`abstract`
+512|`annotation`
+1024|`variable`
+2048|`serializable`
+
 ### Type metamodels
 
 Type metamodel objects have these keys in addition to the common ones:
