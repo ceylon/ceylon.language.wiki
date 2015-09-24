@@ -10,6 +10,28 @@ Type arguments for function are very similar; they are passed as the last argume
 
 `{Type$type:{t:List,a:{List$Element:{t:Integer}}}}`
 
+## Representation of type information at runtime
+
+For a given type `Foo`:
+
+Key     | Description
+--------|------------
+`Foo.$$`|constructor function
+`Foo.$$.T$name`|type name, such as `com.pkg::Foo`
+`Foo.$$.T$all` |a map for supertype by name
+`Foo.$$.T$all[typeName]`|`Foo` (this type)
+
+The constructor proto is enhanced with two functions (that can then be called on every instance):
+
+Key     | Description
+--------|------------
+`Foo.$$.prototype.getT$name`|the type name
+`Foo.$$.prototype.getT$all`|the supertypes
+
+# Metamodel
+
+Watch out, there are two sorts of metamodel in JS: the compile-time metamodel which likes in `name-version-model.js` files, and the runtime metamodel which is included in the main `name-version.js` file.
+
 ## Runtime metamodel
 
 Every function has a property called `$crtmm$` which contains its runtime metamodel information. It's a function which returns an object with all the data for the function or type; the function need only be called once. There's a helper function called `getrtmm$$` which replaces the function with its returned object and stored it under the same property:
