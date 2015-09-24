@@ -20,6 +20,7 @@ Key     | Description
 `Foo.$$.T$name`|type name, such as `com.pkg::Foo`
 `Foo.$$.T$all` |a map for supertype by name
 `Foo.$$.T$all[typeName]`|`Foo` (this type)
+`Foo.$crtmm$`|The runtime metamodel function (see below)
 
 The constructor proto is enhanced with two functions (that can then be called on every instance):
 
