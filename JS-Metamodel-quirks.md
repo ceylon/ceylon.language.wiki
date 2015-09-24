@@ -72,6 +72,15 @@ Key  | Description
 | $t | The return type. For functions with MPL this is the return type of the innermost function. |
 | ps | The parameter list. For functions with MPL this is the parameter list of the outermost function. |
 
+### Value metamodels
+
+Value metamodel objects have these keys:
+
+Key  | Description
+-----|----------
+| $t | The value type. |
+| name | The value name. |
+
 ## Packed annotations
 
 The `pa` key contains a numeric value indicating the presence of certain annotations. Starting from least significant, the packed annotations are: `shared`, `actual`, `formal`, `default`, `sealed`, `final`, `native`, `late`, `abstract`, `annotation`, `variable` and `serializable`. So if the value of `pa` is 5, it means `shared` and `formal`.
