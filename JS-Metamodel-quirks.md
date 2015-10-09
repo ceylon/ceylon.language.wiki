@@ -105,3 +105,11 @@ The `pa` key contains a numeric value indicating the presence of certain annotat
 ## Attributes
 
 Toplevel attributes are implemented as functions, so they contain a metamodel just like any other model object. However, member attributes are implemented using JS properties, so there is a separate property in the attribute's container, prefixed `$prop$get`. For example for the `string` property of a type, the metamodel is under `$prop$getString`.
+
+## Compile metamodel
+
+Stuffed in `.meta` fields. 
+
+### Packages
+
+Public members are found by name as properties. Unshared members are found in the `'$pkgunsh$'+this.name.$_replace('.','$')` object member by name as properties.
