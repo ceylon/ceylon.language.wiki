@@ -86,7 +86,8 @@ Function metamodel objects have these keys:
 
 Key  | Description
 -----|----------
-| $t | The return type. For functions with MPL this is the return type of the innermost function. |
+| $t | The outermost return type. For functions with MPL this is the "full type": a `Callable` which is the return type of the outermost function. |
+| $rt | The innermost return type. For functions with MPL this is the return type of the innermost function. |
 | ps | The parameter list. For functions with MPL this is the parameter list of the outermost function. |
 
 ### Value metamodels
